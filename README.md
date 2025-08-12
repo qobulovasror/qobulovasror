@@ -48,3 +48,6 @@
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=qobulovasror&show_icons=true&locale=en" alt="qobulovasror" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=qobulovasror&" alt="qobulovasror" /></p>
+
+
+![Summary card](https://robocontest-stats-card.vercel.app/cards/robocontest/qobulovasror?extension_type=card&theme=dark)
