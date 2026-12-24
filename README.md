@@ -37,11 +37,11 @@ I build Python backends and the interfaces people use on top of them. At Summert
 ## Recent work
 
 <!-- recent:start -->
-- **[ogoh](https://github.com/qobulovasror/ogoh)** (Dec 23)
+- **[ogoh](https://github.com/qobulovasror/ogoh)**: Telegram bot that collects AI news, ranks it with Gemini and sends personal digests, with a search a (Dec 24)
+- **[englishflow](https://github.com/qobulovasror/englishflow)**: Vocabulary learning with spaced repetition: NestJS API, Vue web app, Flutter app and browser extensi (Dec 24)
+- **[QuizArena](https://github.com/qobulovasror/QuizArena)**: Real-time multiplayer quiz platform: Go, WebSocket, PostgreSQL and React (Dec 24)
+- **[Stride](https://github.com/qobulovasror/Stride)**: AI-assisted goal planner: Flutter app, TypeScript API and MCP server (Dec 24)
 - **[focus](https://github.com/qobulovasror/focus)**: Prevent over use social app (Dec 23)
-- **[TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom)** (Dec 23)
-- **[cs2-in-mac](https://github.com/qobulovasror/cs2-in-mac)**: Play Counter-Strike 2 game in mac (silicon chip) (Dec 19)
-- **[bashlings](https://github.com/qobulovasror/bashlings)**: Bashlings — A Linux and Bash learning ecosystem (Dec 1)
 <!-- recent:end -->
 
 <img src="https://komarev.com/ghpvc/?username=qobulovasror&label=Profile%20views&color=1fb8b4&style=flat" alt="Profile views">
