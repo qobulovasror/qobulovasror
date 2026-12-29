@@ -37,7 +37,7 @@ I build Python backends and the interfaces people use on top of them. At Summert
 ## Recent work
 
 <!-- recent:start -->
-- **[geo-race](https://github.com/qobulovasror/geo-race)**: Race your friends to a city on a 3D globe. Free browser game, no account. (Dec 27)
+- **[geo-race](https://github.com/qobulovasror/geo-race)**: Race your friends to a city on a 3D globe. Free browser game, no account. (Dec 28)
 - **[ogoh](https://github.com/qobulovasror/ogoh)**: Telegram bot that collects AI news, ranks it with Gemini and sends personal digests, with a search a (Dec 24)
 - **[englishflow](https://github.com/qobulovasror/englishflow)**: Vocabulary learning with spaced repetition: NestJS API, Vue web app, Flutter app and browser extensi (Dec 24)
 - **[QuizArena](https://github.com/qobulovasror/QuizArena)**: Real-time multiplayer quiz platform: Go, WebSocket, PostgreSQL and React (Dec 24)
